@@ -1,0 +1,76 @@
+--------"Welcome to Ekfat's Creation"---------
+                 -we care about your good health
+
+
+         " Menu"  
+
+  Item name          ----- Vanilla sponge cake
+The flavour        ----- Chocolate vanilla
+Weight             ----- 1.000000 pound
+Calory             ----- 58.700001 
+Ingredients        ----- flour,corn flour,eggs,sugar,baking powder 
+Taste              ----- sweet 
+price              ----- 650 tk per pound
+Manufacturing date ----- 26/12/21 tk
+Expire date        ----- 29/12/21
+Membership disount ----- 25%
+Vat:               ----- 10%
+Product id:        ----- 2tyE7
+Delivery charge:   ----- 200 tk (If you want to get home delivery)
+
+Item name          ----- Chocolate mud cake
+The flavour        ----- Chocolate coffee
+Weight             ----- 2.000000 pound
+Calory             ----- 56.000000 
+Ingredients        ----- flour,corn flour,eggs,sugar,baking powder,cocoa powdwe,chocolate,chocolate & cofsweet 
+Taste              ----- sweet 
+price              ----- 700 tk per pound
+Manufacturing date ----- 26/12/21 tk
+Expire date        ----- 28/12/21
+Membership disount ----- 15%
+Vat:               ----- 10%
+Product id:        ----- vh3B
+Delivery charge:   ----- 200 tk (If you want to get home delivery)
+
+Item name          ----- Redvelvet
+The flavour        ----- redvelvet
+Weight             ----- 2.000000 pound
+Calory             ----- 80.000000 
+Ingredients        ----- flour,corn flour,eggs,sugar,baking powder,milk,yogurt 
+Taste              ----- cheese frosting 
+price              ----- 800 tk per pound
+Manufacturing date ----- 25/12/21 tk
+Expire date        ----- 27/12/21
+Membership disount ----- 10%
+Vat:               ----- 10%
+Product id:        ----- fg##3
+Delivery charge:   ----- 200 tk (If you want to get home delivery)
+
+Item name          ----- Mint cake
+The flavour        ----- lemon/orange
+Weight             ----- 1.000000 pound
+Calory             ----- 54.000000 
+Ingredients        ----- flour,corn flour,eggs,sugar,baking powder,lemon essance 
+Taste              ----- sweet 
+price              ----- 400 tk per pound
+Manufacturing date ----- 26/12/21 tk
+Expire date        ----- 30/12/21
+Membership disount ----- 5%
+Vat:               ----- 10%
+Product id:        ----- tdfBV@
+Delivery charge:   ----- 200 tk (If you want to get home delivery)
+
+Item name          ----- Butterscotch moist cake
+The flavour        ----- Butterscotch
+Weight             ----- 1.000000 pound
+Calory             ----- 23.000000 
+Ingredients        ----- flour,corn flour,eggs,sugar,baking powder,butterscotch essance 
+Taste              ----- sweet 
+price              ----- 850 tk per pound
+Manufacturing date ----- 24/12/21 tk
+Expire date        ----- 26/12/21
+Membership disount ----- 5%
+Vat:               ----- 10%
+Product id:        ----- gfd$444
+Delivery charge:   ----- 200 tk (If you want to get home delivery)
+
